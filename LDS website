@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FrontDesk AI | 24/7 AI Receptionist</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #1e293b, #020617);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #22c55e;
+      color: #022c22;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 10px;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #020617;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #020617;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+    .contact {
+      text-align: center;
+    }
+    .contact p {
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>FrontDesk AI</h1>
+  <p>24/7 AI Receptionist for small UK businesses. Never miss a customer enquiry again.</p>
+  <a href="#contact" class="btn">Get a Free Demo</a>
+</header>
+
+<section>
+  <h2>What We Do</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🤖 AI Receptionist</h3>
+      <p>Answers website chats instantly, day or night.</p>
+    </div>
+    <div class="card">
+      <h3>📋 Lead Capture</h3>
+      <p>Collects customer name, service needed, and contact details.</p>
+    </div>
+    <div class="card">
+      <h3>📲 Instant Delivery</h3>
+      <p>Sends enquiries straight to your email or WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Who It's For</h2>
+  <div class="grid">
+    <div class="card">Tree Surgeons & Landscapers</div>
+    <div class="card">Cleaners & Car Detailers</div>
+    <div class="card">Plumbers, Electricians & Trades</div>
+    <div class="card">Any Local Service Business</div>
+  </div>
+</section>
+
+<section>
+  <h2>Why Choose FrontDesk AI</h2>
+  <div class="grid">
+    <div class="card">✔ Works 24/7</div>
+    <div class="card">✔ Cheaper than hiring staff</div>
+    <div class="card">✔ Looks professional</div>
+    <div class="card">✔ Simple monthly pricing</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Free Demo</h2>
+  <p>Want to see how an AI receptionist works on your website?</p>
+  <p><strong>Email:</strong> yourname@email.com</p>
+  <p><strong>Phone:</strong> 07XXX XXXXXX</p>
+  <p>Get in touch today for a free demo setup.</p>
+</section>
+
+<footer>
+  © 2026 FrontDesk AI. All rights reserved.
+</footer>
+
+</body>
+</html>
